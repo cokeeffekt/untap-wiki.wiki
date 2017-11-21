@@ -1,6 +1,8 @@
 Welcome to the world of Untap.in CCG Play Testing!
 
-#**Registration & Validation**
+# **Registration & Validation**
+***
+
 To get started, like anywhere else on the world wide web you'll need to create an account. Once you're on the Untap.in homepage you will see a login screen, simply click "Register" to create an account.
 
 Once you have clicked Register, you will be greeted by the registration form where you get to choose your own unique username in which other players will be able to identify you. Be creative! However be sure not to use personal information in your username as it will be public. You will also need to enter a valid email address that you own as your account will be restricted if you cannot validate your email address once your account is created. Don't worry, no one can see your email address.
@@ -16,6 +18,3 @@ If you haven't received a Validation email, please wait up to 30 minutes after r
 If your email is correct, please try clicking the re-send validation email link and waiting another 30 minutes.
 
 If you still don't receive anything, you may need to log in to your email providers settings and white-list the domain https://untap.in/ - If you're unsure how to white list a domain within your email service, please Google how and follow the instructions you find. After you have white-listed the Untap domain please attempt the re-send validation email link once again.
-
-
-
