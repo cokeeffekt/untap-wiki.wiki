@@ -15,7 +15,7 @@ Once you successfully register an account you will be able to login, simply use 
 
 ![](https://github.com/cokeeffekt/untap-wiki/blob/master/mainpage.png?raw=true)
 
-You may be eager to jump in and say hello but uh-oh! You can't type in the chat due to an error message saying you need to validate your account.
+You may be eager to jump in and say hello but uh-oh! You can't type in the chat due to an error message saying you need to validate the email address on your account.
 
 ![](https://github.com/cokeeffekt/untap-wiki/blob/master/validation.png?raw=true)
 
