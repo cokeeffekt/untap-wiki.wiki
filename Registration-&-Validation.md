@@ -1,6 +1,3 @@
-# **Registration & Validation**
-***
-
 To get started, like anywhere else on the world wide web you'll need to create an account. Once you're on the Untap.in homepage you will see a login screen, simply click "Register" to create an account.
 
 ![](https://github.com/cokeeffekt/untap-wiki/blob/master/register.png?raw=true)
