@@ -16,5 +16,5 @@ Never fear, you should have received an email looking similar to the below that 
 If you haven't received a Validation email, please wait up to 30 minutes after registering to receive it (and check your spam folder). If after 30 minutes you still haven't received it and you can't find it in a spam or junk folder, navigate to your Account tab and ensure the email address you registered with is correct.
 ![](untap-wiki/accountemailvalid.png)
 If your email is correct, please try clicking the re-send validation email link and waiting another 30 minutes.
-![](untap-wiki/clickherevalidemail.png)
+![](https://github.com/cokeeffekt/untap-wiki/blob/master/clickherevalidemail.png?raw=true)
 If you still don't receive anything, you may need to log in to your email providers settings and white-list the domain https://untap.in/ - If you're unsure how to white list a domain within your email service, please Google how and follow the instructions you find. After you have white-listed the Untap domain please attempt the re-send validation email link once again.
