@@ -1,5 +1,3 @@
-Welcome to the world of Untap.in CCG Play Testing!
-
 # **Registration & Validation**
 ***
 
