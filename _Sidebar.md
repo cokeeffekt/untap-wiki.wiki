@@ -1,5 +1,5 @@
 # Pages
-* [Facebook](https://www.facebook.com/untap/)
+* [Registration](/cokeeffekt/untap-wiki/wiki/1.-Registration-&-Validation/)
 * [Reddit](https://www.reddit.com/r/untap)
 * [Patreon](https://www.patreon.com/untap)
 * [Twitter](https://twitter.com/Untap_in)
