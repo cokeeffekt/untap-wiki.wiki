@@ -1,3 +1,9 @@
+# Pages
+* [Facebook](https://www.facebook.com/untap/)
+* [Reddit](https://www.reddit.com/r/untap)
+* [Patreon](https://www.patreon.com/untap)
+* [Twitter](https://twitter.com/Untap_in)
+
 # Social Links 
 * [Facebook](https://www.facebook.com/untap/)
 * [Reddit](https://www.reddit.com/r/untap)
