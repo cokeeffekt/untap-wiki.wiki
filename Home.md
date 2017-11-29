@@ -7,8 +7,8 @@ Can't find what you're looking for here? Feel free to email us with your questio
 
 
 ### Social Links 
-* [Facebook](https://www.facebook.com/untap/)  * [Reddit](https://www.reddit.com/r/untap)  
-
+* [Facebook](https://www.facebook.com/untap/)  
+* [Reddit](https://www.reddit.com/r/untap)  
 * [Patreon](https://www.patreon.com/untap) 
 * [Twitter](https://twitter.com/Untap_in)
 
