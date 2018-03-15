@@ -1,6 +1,6 @@
 # Welcome to the Untap.in Guidebook!
 
-Untap.in is a browser based simulated tabletop platform designed for play-testing CCGs - This page is for learning how to use it!
+Untap.in is a browser based simulated tabletop platform designed for play-testing CCGs - This page is for learning how to use it.
 
 Use the menu on the right to find the answers you are looking for.
 
