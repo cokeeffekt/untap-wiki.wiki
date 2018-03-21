@@ -18,5 +18,5 @@
   - [Create](https://github.com/SharpMax/untap-wiki/wiki/5.-Games#creating-games-)
   - [Play](https://github.com/SharpMax/untap-wiki/wiki/5.-Games#playing-games-)
 - [**Hotkeys**](https://github.com/SharpMax/untap-wiki/wiki/6.-Hotkeys)
-- [**Card Editing**](https://github.com/SharpMax/untap-wiki/wiki/8.-Card-Editing)
 - [**Error Reporting**](https://github.com/SharpMax/untap-wiki/wiki/7.-Error-Reporting)
+- [**Card Editing**](https://github.com/SharpMax/untap-wiki/wiki/8.-Card-Editing)
