@@ -21,6 +21,7 @@
   - [Create](https://github.com/cokeeffekt/untap-wiki/wiki/5.-Games#creating-games-)
   - [Play](https://github.com/cokeeffekt/untap-wiki/wiki/5.-Games#playing-games-)
   - [Hotkeys](https://github.com/cokeeffekt/untap-wiki/wiki/6.-Hotkeys)
+  - [The Almighty Card Shuffling Algorithm](https://github.com/cokeeffekt/untap-wiki/wiki/The-Almighty-Card-Shuffling-Algorithm)
 - [**Error Reporting**](https://github.com/cokeeffekt/untap-wiki/wiki/7.-Error-Reporting)
   - [Login](https://github.com/cokeeffekt/untap-wiki/wiki/7.-Error-Reporting#cant-login-)
   - [Bug/Issues](https://github.com/cokeeffekt/untap-wiki/wiki/7.-Error-Reporting#standard-bug-reporting-)
