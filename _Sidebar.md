@@ -1,4 +1,5 @@
 - [**Home**](https://github.com/cokeeffekt/untap-wiki/wiki)
+- [**Browser Compatibility**](https://github.com/cokeeffekt/untap-wiki/wiki/Browser-Compatibility)
 - [**Account**](https://github.com/cokeeffekt/untap-wiki/wiki/1.-Registration-&-Validation)
   - [Registration](https://github.com/cokeeffekt/untap-wiki/wiki/1.-Registration-&-Validation#registration-)
   - [Validation](https://github.com/cokeeffekt/untap-wiki/wiki/1.-Registration-&-Validation#validation-)
