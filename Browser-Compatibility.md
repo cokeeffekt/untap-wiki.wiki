@@ -6,4 +6,4 @@ Untap.in utilizes **WebP image format** to run at optimal performance with lossl
 
 You can find a current list of browsers that support WebP image format here: https://caniuse.com/#feat=webp (and thus, work with Untap.in).
 
-_As the majority of pitchfork-wielding users over this issue are devout Firefox users - all we can tell you is that Firefox have stated they are working on compatibility with WebP image format, however that was some time ago and we have no idea when they'll eventually support it._
+_As the majority of users who are shoving pitchforks at us over this issue wanting Firefox to be compatible - all we can tell you is that Firefox have stated they are working on compatibility with WebP image format, however that was some time ago and we have no idea when they'll eventually support it, sorry folks._
